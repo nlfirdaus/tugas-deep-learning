@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tugas-deep-learning/static/css/main.9e6b5aa2.css",
+    "main.js": "/tugas-deep-learning/static/js/main.640e9509.js",
+    "index.html": "/tugas-deep-learning/index.html",
+    "main.9e6b5aa2.css.map": "/tugas-deep-learning/static/css/main.9e6b5aa2.css.map",
+    "main.640e9509.js.map": "/tugas-deep-learning/static/js/main.640e9509.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e6b5aa2.css",
+    "static/js/main.640e9509.js"
+  ]
+}
